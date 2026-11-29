@@ -1,1 +1,4 @@
 .DS_Store
+
+# Private shell config (API keys, tokens). Loaded by Oh My Zsh, never committed.
+oh-my-zsh-customizations/secrets.zsh
