@@ -44,3 +44,11 @@ function gpri() {
   git remote prune origin
   npm install
 }
+
+approve-merge() {
+  if [ -z "$1" ]; then
+    echo "usage: approve-merge <pr-number>" >&2
+    return 1
+  fi
+  gh pr review "$1" --approve && gh pr merge "$1" --auto
+}
