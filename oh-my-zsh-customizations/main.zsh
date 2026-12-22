@@ -17,8 +17,8 @@ alias gb='git --no-pager branch'
 # exports
 export EDITOR='vim';
 export ENABLE_LSP_TOOL=1
-export POSTHOG_CLI_HOST="https://us.posthog.com"
-export POSTHOG_CLI_PROJECT_ID=499486
+export HOG_HOST="https://us.posthog.com"
+export HOG_PROJECT_ID=499486
 export PATH=$PATH:$HOME/go/bin
 export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
 
